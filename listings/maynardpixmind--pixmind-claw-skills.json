@@ -1,0 +1,11 @@
+{
+  "kind": "skill",
+  "id": "pixmind-claw-skills",
+  "name": "Pixmind Claw Skills",
+  "tagline": "30 open-source agent skills for AI image and video generation, editing, transcription and ad analysis.",
+  "description": "Pixmind Claw Skills is a collection of 30 agent skills for generating images and videos, editing clips, transcribing media, analyzing ads, and preparing WeChat articles. Install the full collection with npx skills add Pixmind-io/PixmindClaw or install individual skills via ClawHub. Local workflows use tools such as Python, FFmpeg and ffprobe; cloud workflows send selected inputs to Pixmind and require a PixMind API key, and may consume account credits. Maintained by Pixmind at https://github.com/Pixmind-io.",
+  "group": "AI",
+  "category": "Media",
+  "url": "https://github.com/Pixmind-io",
+  "repo": "Pixmind-io/PixmindClaw"
+}
