@@ -1,5 +1,5 @@
 {
-  "kind": "skill",
+  "kind": "tool",
   "id": "pixmind-claw-skills",
   "name": "Pixmind Claw Skills",
   "tagline": "30 open-source agent skills for AI image and video generation, editing, transcription and ad analysis.",
