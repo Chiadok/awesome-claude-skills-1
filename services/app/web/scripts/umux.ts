@@ -2,7 +2,7 @@
 //   bun scripts/umux.ts            (needs the GitHub CLI, signed in)
 import { parseIssue, UMUX_LABEL, umuxAdjusted, umuxMean } from "../src/umux";
 
-const repo = process.argv[2] ?? "flisk-sh/flisk-tools";
+const repo = process.argv[2] ?? "flisk-sh/awesome-claude-skills";
 const out = Bun.spawnSync([
 	"gh",
 	"issue",

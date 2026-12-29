@@ -222,7 +222,7 @@
 		"group": "Flisk apps",
 		"category": "Marketplace",
 		"url": "https://tools.flisk.si",
-		"repo": "flisk-sh/flisk-tools",
+		"repo": "flisk-sh/awesome-claude-skills",
 		"author": "flisk-sh",
 		"official": true,
 		"license": "MIT",

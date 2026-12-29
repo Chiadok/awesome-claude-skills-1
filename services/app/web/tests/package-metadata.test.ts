@@ -12,6 +12,6 @@ test("package.json has required metadata fields", () => {
 
 	expect(packageJson.repository).toBeDefined();
 	expect(packageJson.repository.url).toBe(
-		"git+https://github.com/flisk-sh/flisk-tools.git",
+		"git+https://github.com/flisk-sh/awesome-claude-skills.git",
 	);
 });

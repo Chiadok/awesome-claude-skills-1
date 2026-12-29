@@ -216,7 +216,7 @@ describe("pages", () => {
 	it("has a publish page whose form points at this repository", async () => {
 		const html = await (await app.request("/publish")).text();
 		expect(html).toContain(
-			'data-repo="https://github.com/flisk-sh/flisk-tools"',
+			'data-repo="https://github.com/flisk-sh/awesome-claude-skills"',
 		);
 		expect(html).toContain('<script src="/publish.js" defer>');
 	});
