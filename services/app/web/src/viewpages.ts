@@ -563,7 +563,7 @@ ${showBig ? `<tr class="sec"><th scope="row" colspan="${picks.length + 1}">${esc
 			crumbs: [{ name: "Ask", path: "ask" }],
 		},
 		`${hero("Compare", "Compare tools, <em>side by side</em>", "Type two to five tools with vs, a comma or and. The answer comes from the data, every check with its meaning, and no AI is called.")}
-<form class="search" role="search" action="${root}/ask" method="get"><input type="search" name="q" value="${esc(q)}" placeholder="yarn vs npm vs bun" aria-label="Tools to compare"><button type="submit">Compare</button></form>
+<form class="search" role="search" action="${root}/ask" method="get"><input type="search" name="q" value="${esc(q)}" placeholder="yarn vs npm vs bun" aria-label="Tools to compare"${q ? "" : " autofocus"}><button type="submit">Compare</button></form>
 <p class="chiplist" style="margin-top:.8rem">${examples.map((x) => `<a class="chip2" href="${root}/ask?q=${encodeURIComponent(x)}">${esc(x)}</a>`).join("")}</p>
 ${verdict(picks)}${table}${ringLegend(picks)}${picks.length && !showBig ? `<p class="note">The big, real systems checks are left out: they are about containers and services and do not apply to these tools.</p>` : ""}${picks.length ? `<p class="note">Easy to use and Big, real systems count the checks each tool meets, 10 points each; the ticks below show which. Maturity comes from the Adoption Radar rules: release age, version and last update. The two scores come from a checklist written for local development with containers and services, so for tools outside that world, like package managers, read them lightly.</p>` : ""}`,
 		"ask",
