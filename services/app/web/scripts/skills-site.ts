@@ -153,7 +153,7 @@ export function homePage(skills: Skill[]): string {
 		},
 		body: `<header class="top"><h1>${TITLE}</h1>
 <p class="lede">${LEDE} A skill is a page of instructions, and Claude reads it when your question needs it.</p>
-<form class="find" role="search"><label class="hidden" for="q">Search the list</label><input id="q" type="search" placeholder="Search ${skills.length} skills" autocomplete="off">
+<form class="find" role="search"><label class="hidden" for="q">Search the list</label><input id="q" type="search" autofocus placeholder="Search ${skills.length} skills" autocomplete="off">
 <label class="sort"><input id="rising" type="checkbox"> Most stars this week first</label></form>
 <p id="count" role="status" class="note"></p>
 <ul class="jump">${groups.map((g) => `<li><a href="#${g.id}">${esc(g.title)}</a></li>`).join("")}</ul></header>
