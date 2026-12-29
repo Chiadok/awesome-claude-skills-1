@@ -1,0 +1,15 @@
+{
+	"anthropics/skills": "anthropics-skills",
+	"flisk-sh/flisk-cli": "flisk-sh-flisk-cli",
+	"garrytan/gstack": "garrytan-gstack",
+	"google-gemini/gemini-skills": "google-gemini-gemini-skills",
+	"google/agents-cli": "google-agents-cli",
+	"leonxlnx/taste-skill": "leonxlnx-taste-skill",
+	"mattpocock/skills": "mattpocock-skills",
+	"nextlevelbuilder/ui-ux-pro-max-skill": "nextlevelbuilder-ui-ux-pro-max-skill",
+	"obra/superpowers": "obra-superpowers",
+	"odykyi/gh-skills": "odykyi-gh-skills",
+	"openai/skills": "openai-skills",
+	"shadcn-ui/ui": "shadcn-ui-ui",
+	"vercel-labs/agent-skills": "vercel-labs-agent-skills"
+}

@@ -18,6 +18,7 @@
     "lint:fix": "biome check . --write",
     "icons": "bun scripts/icons.ts",
     "catalog": "bun scripts/build-catalog.ts",
+    "readme": "bun scripts/readme.ts",
     "rename": "bun scripts/rename.ts"
   },
   "dependencies": {
