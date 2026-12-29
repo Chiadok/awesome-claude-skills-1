@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/flisk-sh/flisk-cli/discussions
     about: Not sure it's a bug? Ask in Discussions.
   - name: Flisk Tools Documentation & README
-    url: https://github.com/flisk-sh/flisk-tools#readme
+    url: https://github.com/flisk-sh/awesome-claude-skills#readme
     about: Read how tools.flisk.si works and how to add your own listing.

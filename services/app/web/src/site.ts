@@ -11,7 +11,7 @@ export const SITE = {
 		"A free, open store of developer tools, AI agent skills and Flisk apps. Search any of them, and sign in with GitHub to add your own. No server, no database.",
 	/** Where the site lives online, ending in a slash. PUBLIC_URL overrides it at run time. */
 	url: "https://tools.flisk.si/",
-	repo: "https://github.com/flisk-sh/flisk-tools",
+	repo: "https://github.com/flisk-sh/awesome-claude-skills",
 	lang: "en",
 	locale: "en_US",
 	/** The organization or person behind it, for JSON-LD and the footer. */
@@ -22,7 +22,7 @@ export const SITE = {
 	themeColor: { light: "#f6f6f4", dark: "#08080c" },
 	/** Where to report a security problem, for /.well-known/security.txt. */
 	securityContact:
-		"https://github.com/flisk-sh/flisk-tools/security/advisories/new",
+		"https://github.com/flisk-sh/awesome-claude-skills/security/advisories/new",
 	/** Shown on /about and sent as FAQPage JSON-LD. Write the questions people type into search and AI assistants. */
 	faq: [
 		{

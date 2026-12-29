@@ -78,7 +78,7 @@ describe("the survey", () => {
 		const ok = await app.request("/umux?c=6&e=5&note=hello");
 		expect(ok.status).toBe(303);
 		expect(ok.headers.get("location")).toStartWith(
-			"https://github.com/flisk-sh/flisk-tools/issues/new?",
+			"https://github.com/flisk-sh/awesome-claude-skills/issues/new?",
 		);
 		expect((await app.request("/umux?c=9&e=5")).status).toBe(400);
 		expect((await app.request("/umux")).status).toBe(400);

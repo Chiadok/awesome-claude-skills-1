@@ -7,7 +7,7 @@ function submit(fields: Record<string, string>): URL {
 	const elements: Record<string, unknown> = {
 		pub: {
 			hidden: true,
-			dataset: { repo: "https://github.com/flisk-sh/flisk-tools" },
+			dataset: { repo: "https://github.com/flisk-sh/awesome-claude-skills" },
 			addEventListener: (_: string, fn: typeof onSubmit) => {
 				onSubmit = fn;
 			},
