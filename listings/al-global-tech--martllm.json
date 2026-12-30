@@ -1,0 +1,12 @@
+{
+  "kind": "skill",
+  "id": "martllm",
+  "name": "martllm",
+  "tagline": "Make and edit pictures, videos, voice-overs, music and 3D from Claude, with the price shown before it runs.",
+  "description": "Claude uses it when someone asks to make or edit a picture, video, voice-over, song or 3D model. It picks a model from MartLLM's live list, shows the price before spending, makes the file and saves it in the folder. It comes in the MartLLM plugin with ten task skills. The keyless MCP server at https://api.martllm.com/mcp/public lists models and prices a request with no account; making media needs a MartLLM account on prepaid credit.",
+  "group": "Agent skills",
+  "category": "Data and AI",
+  "url": "https://github.com/AL-Global-Org/martllm-claude-plugin/blob/main/plugins/martllm/skills/martllm/SKILL.md",
+  "repo": "AL-Global-Org/martllm-claude-plugin",
+  "mcp": { "transport": "http", "url": "https://api.martllm.com/mcp/public", "tools": ["list_models", "get_model", "quote"] }
+}
